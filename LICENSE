@@ -1,0 +1,151 @@
+
+CONTRATO DE LICENCIA DE PROGRAMA DE CÓMPUTO
+
+Entre nosotros,
+
+[…] en adelante denominado el “LICENCIANTE”, y
+
+[…] en adelante denominado el “LICENCIATARIO”, 
+
+ambas partes en adelante referidas conjuntamente como las “PARTES” convienen en celebrar el presente contrato de licencia de uso de un programa de cómputo, conforme con las siguientes cláusulas:
+
+PRIMERA. TITULARIDAD. El LICENCIANTE declara que es el autor, y en consecuencia titular de los derechos patrimoniales del programa de cómputo y sistema titulado […], el cual consiste en un sistema de monitoreo y control vehicular local a través de controladores en puntos de ingreso y salida. El mismo se encuentra comprendido por su código fuente, sus codificaciones adicionales, y compilaciones, así como sus puntos físicos o controladores de monitoreo y control (hardware), la documentación técnica y sus manuales de uso, en adelante denominado “EL SISTEMA”. 
+
+SEGUNDA. OBJETO. El LICENCIANTE concede una licencia de uso no exclusiva y temporal sobre EL SISTEMA al LICENCIATARIO para que sea utilizado en su local comercial (parqueo) ubicado en […] de conformidad con la licencia de usuario final que se adjunta como Anexo 1 a este contrato y que forma parte integral de él. Con la licencia de uso se le hace entrega al LICENCIATARIO, quién adquiere en condición de depositario, un sistema en sitio que cuenta con puntos físicos o controladores de monitoreo y control de vehículos y un programa de computador en formato objeto o aplicación web en versión ejecutable. El LICENCIATARIO no recibe, recibirá ni tendrá acceso al código fuente o a cualquier programación relacionada. 
+
+TERCERA. EJERCICIO DE LOS DERECHOS. El LICENCIANTE declara que previo al presente contrato, no ha cedido los derechos patrimoniales sobre EL SISTEMA a ningún tercero, en consecuencia el LICENCIANTE le garantiza al LICENCIATARIO el uso pacífico del programa mediante el presente contrato, manifestando que es el titular de los mismos o bien que cuenta con la autorización expresa correspondiente para su explotación por parte de los terceros titulares de los mismos.
+
+CUARTA. PLAZO. El LICENCIANTE concede la presente licencia por un plazo de un año sobre EL SISTEMA al LICENCIATARIO. El plazo será prorrogable por periodos iguales salvo que alguna de las partes notifique a la otra su deseo de no continuar con el contrato con al menos 60 días de anticipación al término del periodo. 
+
+QUINTA. TERRITORIALIDAD. Se concede la presente licencia en conjunto con la licencia de usuario final únicamente para el territorio de Costa Rica.  
+
+SEXTA. PRECIO. El precio de la presente licencia es de […] pagadero anualmente a las cuentas bancarias del LICENCIANTE en la forma y a través de los métodos definidos por el LICENCIANTE. 
+
+SETIMA. RESPONSABILIDAD. El LICENCIANTARIO eximirá de toda responsabilidad al LICENCIANTE, a sus representantes, directores, accionistas, empleados, y contratistas de y en contra de cualquier reclamo, demanda, juicio, conflicto, acción legal, pérdidas, daños, perjuicios, pasivos, responsabilidades, derivados del uso del SISTEMA o de las obligaciones ordinarias del LICENCIANTE con el uso del programa. En particular el LICENCIANTE quedará exento de cualquier responsabilidad que surja del incumplimiento por parte del LICENCIANTARIO de cualquier obligación comercial, tributaria, administrativa y o de consumo respecto de las obligaciones del LICENCIANTARIO en el uso del programa con las autoridades gubernamentales de su país, del país donde tenga actividad comercial o en cualquier país en el cual tenga obligaciones fiscales o parafiscales, respecto de sus socios comerciales, clientes comerciales o proveedores y respecto de sus relaciones de consumo con sus clientes en general. 
+
+El LICENCIATARIO no asume responsabilidad alguna por las actuaciones del LICENCIANTE mediante el uso del PROGRAMA ni se substituye como prestador de cualesquiera servicios que preste el LICENCIANTARIO por lo que no asume obligación alguna de prestar servicios, vender productos o de cualquier otra forma realizar actividades comerciales o cumplir con obligaciones comerciales, fiscales, administrativas o de consumo en nombre del LICENCIATARIO. 
+
+En ningún caso, ninguna de las Partes será responsable en relación con estos terminos generales y acuerdo de licencia de usuario final por daños incidentales, indirectos, especiales o punitivos, incluidos los daños basados en la pérdida de beneficios o la pérdida de ingresos, la interrupción comercial o la pérdida de información, la falla de producción, el deterioro de otros bienes o de otro tipo, incluso si se ha informado de la posibilidad de tales daños.
+
+El Cliente será responsable de la reconstrucción de cualquier dato, archivo o programa que sea propiedad del Cliente o que esté en posesión de él o que tenga una licencia otorgada por terceros. El LICENCIANTE solo será responsable de los datos que el SISTEMA almacene durante su funcionamiento y garantiza su disponibilidad para el Cliente en la operación normal de su actividad. El LICENCIANTE no será responsable por la pérdida de datos o la no recolección de estos derivada del malfuncionamiento de las redes, el acceso a internet, u otras fallas técnicas atribuibles al Cliente.
+
+OCTAVA. INTEROPERABILIDAD. El LICENCIANTE en este acto concede acceso al LICENCIANTE a un API (application programming interface) con la finalidad de generar interoperabilidad entre el SISTEMA y cualesquiera sistemas compatibles a efectos de obtener del SISTEMA los datos crudos generados por éste. El API se regirá adicionalmente por el contrato de licencia de usuario final que se anexa a este contrato como Anexo 1. 
+
+NOVENA. CONFIDENCIALIDAD. Las partes se comprometen a no divulgar el contenido del SISTEMA, su información y sus alcances, y se comprometen a mantenerlos bajo secreto, y en este sentido observarán la más completa y estricta confidencialidad. Las partes se comprometen a abstenerse de realizar cualquier acto que deje entrever y/o revele a terceros la información que se comprometen a guardar bajo confidencialidad, a no revelar a terceras personas en forma personal o por interpósita persona alcance alguno, condiciones, conclusiones o recomendaciones totales o parciales ni otra información confidencial. Ambas partes se comprometen y obligan a tratar en forma estrictamente confidencial la información que han obtenido en el transcurso de este acuerdo, en particular los materiales referidos en la cláusula primera, comprometiéndose a no revelar ninguna información contenida o a la que ese hace referencia en este documento, ni la que se derive de los documentos que se llegasen a revisar, sino es por expresa orden de autoridad administrativa o judicial competente, salvo en los casos que la regulación vigente obligue la divulgación de todo o parte de lo acordado en este contrato, o en relación con los empleados de las partes que necesiten saber la información divulgada. 
+
+Las Partes se obligan recíprocamente, en todo momento durante la vigencia de este contrato y después de este, a mantener estricta reserva y absoluta confidencialidad respecto de toda la Información de carácter, artístico, técnico, financiero, comercial y/o de cualquier otra índole, que conocieran sobre la otra parte o sobre los clientes de la otra, en razón de la ejecución del presente acuerdo, y no la podrán utilizar divulgar a terceros salvo expresa autorización escrita de la otra parte. Las partes comprenden que “Información Confidencial” significa los materiales mencionados en la cláusula primera así como cualquier información  no-pública relacionada”, actual o previa de las partes, sean diseños, dibujos, bosquejos, códigos, programas de computador, datos técnicos, secretos de mercadeo o “know-how”, incluyendo, pero sin limitarse a, planes de productos u otra información relacionada a los productos o servicios de las partes y los mercados correspondientes, listas de clientes y clientes, software, desarrollos, invenciones, procesos, fórmulas, tecnología, diseños, dibujos, ingeniería,  información de configuración de hardware, mercadeo, finanzas u otra información del negocio.	
+
+NOVENA. LEGISLACIÓN APLICABLE Y SOLUCIÓN DE CONTROVERSIAS. Las Partes se someten a las leyes de la República de Costa Rica.
+
+Todas las controversias, diferencias, disputas o reclamos que pudieran derivarse de este Acuerdo, su ejecución, incumplimiento, liquidación, interpretación o validez, se resolverán de acuerdo con el Reglamento de Arbitraje del Centro de Arbitraje y Mediación CAM del Colegio de Abogados y Abogadas de Costa Rica por un tribunal unipersonal nombrado conforme al Reglamento  del Centro por medio de arbitraje de derecho. El conflicto se dilucidará de acuerdo con la ley sustantiva de Costa Rica. El laudo arbitral se dictará por escrito, será definitivo, vinculante para las partes e inapelable, salvo el recurso de revisión o de nulidad.  Una vez que el laudo se haya dictado y se encuentre firme, producirá los efectos de cosa juzgada material y las partes deberán cumplirlo sin demora. Los árbitros decidirán cuál parte deberá pagar las costas procesales y personales, así como otros gastos derivados del arbitraje, además de las indemnizaciones que procedieren. El procedimiento de arbitraje será conducido en idioma español
+
+DÉCIMA. TERMINACIÓN. Este contrato podrá ser terminado por las siguientes razones:
+    a) Por el no pago del precio de la licencia en la fecha acordada entre las partes. 
+    b) Con la finalización del plazo del contrato cuando alguna de las partes notifique a la otra su intención de terminar el contrato con al menos sesenta días de anticipación al vencimiento del plazo. 
+    c) En cualquier tiempo si alguna de las partes notifica a la otra con al menos noventa días de anticipación su deseo de no continuar con el presente contrato. 
+    d) La fuerza mayor o caso fortuito que hagan imposible el cumplimiento de las obligaciones materiales previstas en este contrato, así como cualquier otra situación o evento, debidamente demostrado, que impida el desarrollo de la aplicación objeto de éste contrato.
+DÉCIMA PRIMERA. COMUNICACIONES. Comunicaciones y notificaciones. Cualquier notificación o comunicación entre las partes en relación con el presente Contrato, deberá ser por escrito y enviada por email o por cualquier otro medio de fácil comprobación. Las notificaciones y comunicaciones serán efectivas cuando sean entregadas en las direcciones que se detallan de seguido.
+
+LICENCIANTE: [insertar dirección exacta y con señas del AUTOR]; al correo electrónico [Insertar correo electrónico] con atención al Sr. [insertar nombre completo de la persona a la cual se le van a dirigir las notificaciones].
+
+LICENCIATARIO: [insertar dirección exacta y con señas del AUTOR]; al correo electrónico [Insertar correo electrónico] con atención al Sr. [insertar nombre completo de la persona a la cual se le van a dirigir las notificaciones]. 
+
+DÉCIMA SEGUNDA. MISCELÁNEOS. 
+Modificaciones al Contrato: Cualquier modificación al presente Contrato deberá ser acordada por ambas Partes por escrito.
+No representación: Ninguna de las partes podrá utilizar este contrato para representar a la otra. 
+Protocolización: Cualquiera de las Partes podrá protocolizar el presente Contrato.
+Encabezados: Los títulos utilizados como encabezados en cada sección y capítulo de este Contrato son incorporados para facilitar su lectura y no deberán ser considerados como parte del texto para interpretar su contenido.
+Nulidad: La nulidad o ilegalidad declaradas por autoridad competente alguna, de las estipulaciones de este Contrato, o de su aplicación a cualquier persona, lugar o circunstancia, no afectará la validez, legalidad y exigibilidad de las restantes estipulaciones, o su aplicación a otras personas, lugares o circunstancias. 
+No relación laboral: Las Partes reconocen y manifiestan que el presente Contrato no configura una relación laboral. Las partes no adquieren relación laboral alguna entre ellas. EL  LICENCIANTE queda eximido respecto del LICENCIATARIO y sus empleados, de cualquier responsabilidad laboral en todos sus extremos, y de todas las cargas sociales, tales como salario, vacaciones, aguinaldos, preavisos, cesantías, y otros, como seguros y pólizas de riesgos profesionales exigidos por ley a ésta para con sus empleados o colaboradores.
+No cesión: este contrato podrá ser cedido por parte del LICENCIATARIO a terceras personas previo comunicación expresa al LICENCIANTE.
+ 
+En fe de lo anterior, firmamos en la ciudad de San José, el día …….. de …………del  año …………..
+
+
+
+
+_________________________________
+LICENCIANTE
+_________________________________
+LICENCIATARIO 
+
+
+
+
+
+
+
+
+
+Términos generales y Acuerdo de licencia de usuario final
+
+    1. GENERAL
+Acuerdo vinculante. Estos Términos Generales y el Acuerdo de Licencia de Usuario Final (el "Acuerdo") es un Acuerdo legalmente vinculante entre usted como Cliente y [...] como LICENCIANTE y propietario del sistema denominado [...] en adelante DESARROLLADOR. SI NO ESTÁ DE ACUERDO CON LOS TÉRMINOS Y CONDICIONES CONTENIDOS EN ESTE ACUERDO, DEBE NOTIFICAR INMEDIATAMENTE AL DESARROLLADOR. POR FAVOR LEA ESTOS TERMINOS GENERALES Y ACUERDO DE LICENCIA DE USUARIO FINAL Y ASEGÚRSE DE ENTENDER CADA DISPOSICIÓN. 
+
+AL INSTALAR EL SISTEMA POR PRIMERA VEZ Y HACER CLIC EN EL BOTÓN O ACTIVAR LA CASILLA PARA CONFIRMAR SU ACEPTACIÓN DE ESTE ACUERDO LEGAL, ACEPTARÁ TODOS LOS TÉRMINOS DEL MISMO. IGUALMENTE, AL USAR, COPIAR O INSTALAR EL SISTEMA ESTÁ ACEPTANDO TODOS LOS TÉRMINOS DE ESTE ACUERDO. SI NO ESTÁ DE ACUERDO CON TODOS ESTOS TÉRMINOS, NO ACTIVE LA CASILLA, HAGA CLIC EN EL BOTÓN NI TAMPOCO USE, COPIE O INSTALE EL SISTEMA, Y DESINSTALE EL SISTEMA DE TODOS LOS DISPOSITIVOS QUE CONTROLE O TENGA EN PROPIEDAD. SI NO ACEPTA LOS TÉRMINOS DE ESTE ACUERDO Y HA COMPRADO UN PRODUCTO QUE CONTIENE EL SISTEMA DEVUELVA EL PRODUCTO. 
+
+    2. CONCESIÓN DE LA LICENCIA
+Sujeto al pago debido de los derechos de licencia, el Licenciante otorga al Cliente un derecho no exclusivo y limitado al territorio para utilizar el sistema en sus operaciones internas, sujeto a los términos y condiciones de este Acuerdo. Como parte de esta licencia, el usuario puede (A) utilizar el Sistema de la forma descrita en la documentación del usuario; (B) Reproducir por úna úncia vez una copia del sistema en un equipo de uso personal como copia de respaldo; y (C) transferir todos los derechos de uso del sistema a otra persona, en tanto que esa persona acepte la obligación de cumplir los términos y condiciones de este Acuerdo, y que tras dicha transferencia usted deje de utilizar el sistema.
+
+Limitaciones de licencia. El SISTEMA se distribuye en virtud de una licencia y no se vende al usuario. El usuario solo tiene derecho no exclusivo de uso del SISTEMA según lo establecido en este Acuerdo. El usuario no tiene derecho a (i) modificar, adaptar o de cualquier otra manera crear cualquier obra derivada del SISTEMA (con la excepción de cualquier licencia de código abierto pertinente que pueda existir), (ii) aplicar ingeniería inversa, desensamblar, descompilar el SISTEMA, ni intentar en modo alguno reducir y convertir el SISTEMA a un formato legible, excepto cuando así las leyes lo permiten o si el LICENCIANTE debe permitir dicha actividad conforme a los términos de una licencia de código abierto aplicable; (iii) quitar o alterar cualquier nota de copyright, marca registrada u otras notificaciones distintivas de propiedad incluidas en el SISTEMA o documentación del usuario; (iv) si el SISTEMA es firmware, copiar el firmware (con la excepción de una sola copia de seguridad con la única intención de respaldarla), usarlo en un sistema multiusuario o utilizarlo de forma independiente del producto en el que está integrado; (v) usar el SISTEMA para transmitir programas de computador maliciosos, de virus u otros códigos de software, archivos o programas dañinos o eludir, desactivar o interferir con las funciones relativas a la seguridad del SISTEMA; (v) usar el SISTEMA para recopilar o recoger cualquier información o datos personales de identificación de terceros para enviar comunicaciones comerciales no autorizadas o invadir los derechos de privacidad de cualquier tercero; o (vi) usar el SISTEMA para cualquier fin ilegal o de cualquier manera que infrinja el presente Acuerdo. 
+
+Auditoría. El Licenciante tiene derecho, previa notificación, a acceder a las instalaciones, sistemas y documentación del Cliente para verificar que el uso del Cliente cumple con las condiciones de la Licencia. El Cliente proporcionará al Licenciante una asistencia de auditoría razonable sin costo para el Licenciante. Si la auditoría revela que el Cliente no cumple con las limitaciones de la licencia o con los términos de la Licencia, el Cliente será responsable de los costos de la auditoría del Licenciante y será responsable, si corresponde, del pago de cualquier exceso. 
+
+    3. MANTENIMIENTO
+Estos términos generales y acuerdo de licencia de usuario final no conceden al Cliente derecho alguno de actualización, mejoras o mantenimiento. Sin embargo, el LICENCIANTE podrá ofrecer y proveer mejoras o actualizaciones de este SISTEMA cuando así lo considere pertinente, sin previa autorización y cuya actualización podrá ser automática y sin previo aviso. Si el cliente decide no descargar algunas de las actualizaciones o mejoras este acepta que el SISTEMA puede quedar expuesto a amenazas de seguridad importantes o que bien podría quedar inservible. Es posible que también se actualice automáticamente al usuario con archivos de datos en su beneficio, como por ejemplo información actualizada del dispositivo para identificar dispositivos nuevos en red. Al aceptar los términos y condiciones de este Acuerdo el cliente también acepta las actualizaciones automáticas. En la información de contacto del SISTEMA encontrará información de soporte, ya sea en forma de ayuda técnica para resolver problemas, o bien como eliminación de errores y mejora del software continuas, y soporte de aplicaciones. 
+
+    4. SISTEMA Y HARDWARE DE TERCEROS.
+Compatibilidad. A menos que se acuerde lo contrario, el Licenciante será responsable de la compatibilidad del SISTEMA con productos de Terceros a su entera discrecionalidad, no estando obligado a proveer compatibilidad ni interoperabilidad.
+
+    5. DERECHOS DE PROPIEDAD INTELECTUAL
+Todos los derechos de titularidad y propiedad intelectual (entre otros los derechos de autor, patentes, secretos comerciales y marcas registradas) en y para el SISTEMA, los materiales impresos que acompañan y cualquier copia del SISTEMA, son propiedad del LICENCIANTE, de sus socios, o de empresas relacionados. Por consiguiente, el usuario deber tratar el SISTEMA como cualquier otro material protegido por propiedad internacionales y según lo dispuesto en este Acuerdo. Toda la información, documentación, arte u obra objeto de propiedad intelectual que sea divulgada, entregada o de cualquier forma transmitida por o a través del SISTEMA, es propiedad del LICENCIANTE y no se concede ni presume ninguna licencia u otros derechos de uso más allá de los estipulados en este acuerdo. 
+
+Términos de licencia de código abierto. El Cliente reconoce y acepta expresamente que el SISTEMA puede incluir licencias de código abierto. El SISTEMA de código abierto se otorga bajo licencia y se distribuye bajo licencias de SISTEMA de código abierto / libre, como la Licencia Pública General de GNU (GPL) o la Licencia Pública General Menor de GNU. En ningún caso, el Licenciante será responsable de los daños, sin importar el origen o la conexión con el SISTEMA de código abierto.
+
+    6. INDEMNIZACIÓN POR PROPIEDAD INTELECTUAL O INFRACCIÓN
+En caso de que el LICENCIANTE reciba una reclamación, se vea envuelta en un procedimiento legal o sufra pérdidas o daños económicos derivados de la infracción de estos términos generales y acuerdo de licencia de usuario final, el cliente será responsable de compensar por el monto completo de la pérdida, así como por cualquier monto razonable en el que el LICENCIANTE incurra en costas, costas de abogado y costas de juicio. 
+
+    7. GARANTÍA Y DESCARGO DE RESPONSABILIDAD.
+El LICENCIANTE garantiza el ejercicio pacífico de los derechos de uso sobre el SISTEMA, manifestando que es el titular único y exclusivo de los mismos o bien que cuenta con la autorización correspondiente para su cesión por parte de los terceros titulares de los mismos. 
+
+    8. LIMITACIONES DE RESPONSABILIDAD
+El LICENCIANTE quedará exento de cualquier responsabilidad que surja del incumplimiento por parte del LICENCIANTARIO de cualquier obligación comercial, tributaria, administrativa y o de consumo respecto de las obligaciones del LICENCIANTARIO en el uso del programa con las autoridades gubernamentales de su país, del país donde tenga actividad comercial o en cualquier país en el cual tenga obligaciones fiscales o parafiscales, respecto de sus socios comerciales, clientes comerciales o proveedores y respecto de sus relaciones de consumo con sus clientes en general.
+
+Daños indirectos. En ningún caso, ninguna de las Partes será responsable en relación con estos términos generales y acuerdo de licencia de usuario final por daños incidentales, indirectos, especiales o punitivos, incluidos los daños basados en la pérdida de beneficios o la pérdida de ingresos, la interrupción comercial o la pérdida de información, la falla de producción, el deterioro de otros bienes o de otro tipo, incluso si se ha informado de la posibilidad de tales daños.
+
+Pérdida de datos. El Cliente será responsable de la reconstrucción de cualquier dato, archivo o programa que sea propiedad del Cliente o que esté en posesión de él o que tenga una licencia otorgada por terceros. El LICENCIANTE solo será responsable de los datos que el SISTEMA almacene durante su funcionamiento y garantiza su disponibilidad para el Cliente en la operación normal de su actividad. El LICENCIANTE no será responsable por la pérdida de datos o la no recolección de estos derivada del malfuncionamiento de las redes, el acceso a internet, u otras fallas técnicas atribuibles al Cliente. 
+
+    9. MANEJO DE DATOS SENSIBLES
+General. Cada Parte protegerá los datos personales contra el acceso y el uso no autorizados y cumplirá con las leyes y regulaciones aplicables al procesar dichos datos. El Cliente y el Licenciante, cuando corresponda, se comprometerán con las cláusulas de la Ley de Protección del Ciudadano ante el tratamiento de sus Datos Personales de Costa Rica y con cualesquiera otros acuerdos aplicables al transferir y procesar datos personales. Bajo ninguna circunstancia dichos datos serán utilizados para para enviar comunicaciones comerciales no autorizadas o invadir los derechos de privacidad de cualquier tercero. 
+
+El cliente solo puede procesar los datos personales recolectados para el funcionamiento propio del sistema. El cliente entiende que, al utilizar el SISTEMA, brinda su consentimiento para la recopilación, uso y divulgación de su información personal y los datos agregados, y que su información de identificación personal se recoge, utiliza y es transferida y procesada para el propio funcionamiento del SISTEMA. 
+
+El LICENCIANTE no mantendrá, almacenará ni manejará dichos datos posteriormente a su procesamiento, excepto cuando esté obligado a hacerlo de conformidad con cualquier ley o norma aplicable.
+
+El Licenciante se asegurará de que se tomen las medidas técnicas y organizativas adecuadas para lograr y mantener la seguridad informática adecuada para la protección de los datos del Cliente o de los clientes del cliente.
+
+
+    10. DURACIÓN Y TERMINACIÓN
+Plazo. Este Acuerdo entrará en vigor a partir de la Fecha de inicio o aceptación y continuará a menos que se cancele de conformidad con algún acuerdo paralelo a éste. 
+
+Incumplimiento material. Una Parte puede rescindir este Acuerdo en cualquier momento por un incumplimiento importante o persistente por parte de la otra Parte. Cuando dicha infracción pueda remediarse, una Parte solo podrá rescindirla si la Parte infractora no ha subsanado dicha infracción dentro de los 90 días posteriores a la notificación por escrito de dicha infracción.
+
+Infracción de propiedad intelectual. Este acuerdo puede ser terminado por el LICENCIANTE en cualquier tiempo y en caso de violación de los derechos de propiedad intelectual. En particular por el incumplimiento de las limitaciones descritas en la cláusula segunda. 
+
+Estos Términos generales y Acuerdo de licencia de usuario final, podrán terminarse por las siguientes razones:
+
+    e) Por el no pago del precio de la licencia en la fecha acordada entre las partes. 
+    f) Con la finalización del plazo del Acuerdo cuando alguna de las partes notifique a la otra su intención de terminar el Acuerdo con al menos sesenta días de anticipación al vencimiento del plazo. 
+    g) En cualquier tiempo si alguna de las partes notifica a la otra con al menos noventa días de anticipación su deseo de no continuar con el presente Acuerdo. 
+    h) La fuerza mayor o caso fortuito que hagan imposible el cumplimiento de las obligaciones materiales previstas en este Acuerdo, así como cualquier otra situación o evento, debidamente demostrado, que impida el desarrollo de la aplicación objeto de éste Acuerdo.
+
+    11. LEY APLICABLE Y RESOLUCIÓN DE CONFLICTOS.
+Todas las controversias, diferencias, disputas o reclamos que pudieran derivarse de este Acuerdo, su ejecución, incumplimiento, liquidación, interpretación o validez, se resolverán de acuerdo con el Reglamento de Arbitraje del Centro de Arbitraje y Mediación CAM del Colegio de Abogados y Abogadas de Costa Rica por un tribunal unipersonal nombrado conforme al Reglamento  del Centro por medio de arbitraje de derecho. El conflicto se dilucidará de acuerdo con la ley sustantiva de Costa Rica. El laudo arbitral se dictará por escrito, será definitivo, vinculante para las partes e inapelable, salvo el recurso de revisión o de nulidad.  Una vez que el laudo se haya dictado y se encuentre firme, producirá los efectos de cosa juzgada material y las partes deberán cumplirlo sin demora. Los árbitros decidirán cuál parte deberá pagar las costas procesales y personales, así como otros gastos derivados del arbitraje, además de las indemnizaciones que procedieren. El procedimiento de arbitraje será conducido en idioma español. Las Partes se someten a las leyes de la República de Costa Rica.
+
+
+    12.  MISCELÁNEOS. 
+Modificaciones al Acuerdo: Cualquier modificación al presente Acuerdo solo puede ser emitida por el LICENCIANTE.
+No representación: Ninguna de las partes podrá utilizar este Acuerdo para representar a la otra. 
+Encabezados: Los títulos utilizados como encabezados en cada sección y capítulo de este Acuerdo son incorporados para facilitar su lectura y no deberán ser considerados como parte del texto para interpretar su contenido.
+Nulidad: La nulidad o ilegalidad declaradas por autoridad competente alguna, de las estipulaciones de este Acuerdo, o de su aplicación a cualquier persona, lugar o circunstancia, no afectará la validez, legalidad y exigibilidad de las restantes estipulaciones, o su aplicación a otras personas, lugares o circunstancias. 
+No relación laboral: Las Partes reconocen y manifiestan que el presente Acuerdo no configura una relación laboral. Las partes no adquieren relación laboral alguna entre ellas. EL  LICENCIANTE queda eximido respecto del LICENCIATARIO y sus empleados, de cualquier responsabilidad laboral en todos sus extremos, y de todas las cargas sociales, tales como salario, vacaciones, aguinaldos, preavisos, cesantías, y otros, como seguros y pólizas de riesgos profesionales exigidos por ley a ésta para con sus empleados o colaboradores.
